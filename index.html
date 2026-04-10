@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página principal</title>
+</head>
+
+<body>
+
+    <header>
+        <!-- Aca dentro voy a colocar el menu y el logo -->
+    </header>
+
+    <main>
+        <h1>Titulo principal de la web</h1>
+
+        <h2>Taf anidados</h2>
+
+        <ol>
+            <li>Disponer la harina en un bowl.</li>
+            <li>Agregar el aceite, la levadura y el agua. Unir todos los ingredientes hasta formar una masa y amasar por
+                10 minutos más. Reservar por 15 minutos.</li>
+            <li>Dividir el bollo de masa por la mitad y estirar las dos pizzas sobre una fuente para horno. Dejar
+                fermentar por 10 minutos y cubrir con la salsa de tomate.</li>
+            <li>Cocinar en horno pre-calentado medio (180C) hasta que estén cocidas.</li>
+            <li>Terminar de armar las pizzas a tu gusto (muzzarella, albahaca, etc.). Gratinar y a disfrutar.</li>
+        </ol>
+
+        <ul>
+            <li>300 gramos de harina</li>
+            <li>30 gramos de levadura fresca</li>
+            <li>Agua - Cantidad necesaria</li>
+            <li>2 cucharadas de aceite</li>
+            <li>1 botella de salsa de tomate</li>
+        </ul>
+
+        <ol>
+            <li>Gatos</li>
+            <li>Perros:
+                <ul>
+                    <li>Scooby</li>
+                    <li>Lassie</li>
+                    <li>Doge</li>
+                </ul>
+            </li>
+            <li>Vacas</li>
+        </ol>
+
+        <div>
+            <h3>Lorem ipsum dolor sit.</h3>
+
+            <span>Lorem, ipsum dolor A</span>
+            <span>Lorem, ipsum dolor B</span>
+            <span>Lorem, ipsum dolor C</span>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam rerum eaque beatae ex hic, sapiente optio
+                quibusdam iure! Impedit eaque officiis debitis, qui dignissimos iure reprehenderit exercitationem velit
+                temporibus iste!
+            </p>
+
+        </div>
+
+        <!-- HTML -->
+
+        <button id="btn-abrir">Mostrar Aviso</button>
+
+        <dialog id="mi-modal">
+            <h2>¡Confirmación Requerida!</h2>
+            <p>Este es un diálogo nativo, usa ESC para cerrar.</p>
+            <!-- Usaremos el atributo autofocus para que el foco vaya aquí -->
+            <button id="btn-cerrar" autofocus>Entendido</button>
+        </dialog>
+
+
+        <p>
+            Lorem, ipsum dolor.
+        </p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <mark>Quam voluptas eligendi iste. Odio omnis, iste
+                dolorem</mark> veniam corporis consequatur, hic earum repellat doloremque amet quisquam ad neque!
+            Similique, eum officia.</p>
+
+        <section>
+            <h2>Sobre nosotros <mark>30 % OFF</mark></h2>
+            <p>Somos una banda independiente...</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolor iusto quas dolore. Ipsam unde sapiente id
+                ratione similique esse, sunt adipisci dolorum neque fugiat illum provident excepturi error cumque
+                veniam?</p>
+        </section>
+
+        <details>
+            <summary>Click me DETAILS</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum, iusto quam id natus suscipit dicta
+                consequuntur pariatur, corrupti magnam illo aspernatur blanditiis facere voluptatum voluptatibus, rem
+                mollitia quos optio placeat?</p>
+        </details>
+
+        <h2>Lorem, ipsum dolor.</h2>
+
+    </main>
+
+    <footer>
+        <p>mi_correo@email.com</p>
+        <small>© 2026 - Todos los derechos reservados</small>
+    </footer>
+
+    <!-- El Código Fuente -->
+
+    <script>
+        // JavaScript
+
+        const btnAbrir = document.getElementById("btn-abrir");
+        const modalM1 = document.getElementById("mi-modal");
+        const btnCerrarM1 = document.getElementById("btn-cerrar");
+
+        btnAbrir.addEventListener("click", () => {
+            modalM1.showModal();
+        });
+
+        btnCerrarM1.addEventListener("click", () => {
+            modalM1.close();
+        });
+    </script>
+
+</body>
+
+</html>
